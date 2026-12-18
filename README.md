@@ -70,9 +70,25 @@ to compile and build your code, it avoids any arbitrary limitations of
 our scripting APIs, and in general is far more simple and intuitive -
 if you are a reasonably able C++ programmer.
 
-## Upstream AI policy
+## AI policy
 
-[AI policy in TDF wiki](https://wiki.documentfoundation.org/Development/AI_policy).
+AI agents are welcome to handle entire tasks independently. We judge
+contributions by the quality of the work, regardless of who or what
+produced it. Good contributions solve a real problem, work as intended,
+and are easy to maintain.
+
+“My agent did it” is no excuse for slop. When you send an agent to work
+on your behalf, you stake your own reputation on everything it submits
+and says.
+
+The same standard applies to communication. The biggest problem we see
+is writing that sounds impressive but says very little. If a patch fixes
+a crash when opening an empty spreadsheet, say that. Calling it a
+“significant improvement to application robustness” tells us less.
+
+AI-generated slop in issue reports, pull request descriptions and comments
+is just as unwelcome as sloppy code. Keep messages clear, accurate and
+relevant to the discussion.
 
 ## The Build Chain and Runtime Baselines
 
