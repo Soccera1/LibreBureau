@@ -16,31 +16,31 @@
 
 set -e
 
-cp -r "${PREFIXDIR?}"/lib/libreoffice /app/
-ln -s /app/libreoffice/program/soffice /app/bin/libreoffice
+cp -r "${PREFIXDIR?}"/lib/librebureau /app/
+ln -s /app/librebureau/program/soffice /app/bin/librebureau
 
 mkdir -p /app/share/applications
 "${SRCDIR?}"/solenv/bin/assemble-flatpak-desktop.sh "${PREFIXDIR?}"/share/applications/ \
  /app/share/applications/ "${1?}"
 
-## icons/hicolor/*/apps/libreoffice-* ->
+## icons/hicolor/*/apps/librebureau-* ->
 ## icons/hicolor/*/apps/$1-*:
 mkdir -p /app/share/icons
-for i in "${PREFIXDIR?}"/share/icons/hicolor/*/apps/libreoffice-*
+for i in "${PREFIXDIR?}"/share/icons/hicolor/*/apps/librebureau-*
 do
  mkdir -p \
   "$(dirname /app/share/icons/hicolor/"${i#"${PREFIXDIR?}"/share/icons/hicolor/}")"
  cp -a "$i" \
-  "$(dirname /app/share/icons/hicolor/"${i#"${PREFIXDIR?}"/share/icons/hicolor/}")"/"$(echo ${1?}"."${i##*/apps/libreoffice-} | sed -e "s/\.startcenter//")"
+  "$(dirname /app/share/icons/hicolor/"${i#"${PREFIXDIR?}"/share/icons/hicolor/}")"/"$(echo ${1?}"."${i##*/apps/librebureau-} | sed -e "s/\.startcenter//")"
 done
 
 mkdir -p /app/share/runtime/locale
-for i in $(ls /app/libreoffice/program/resource)
+for i in $(ls /app/librebureau/program/resource)
 do
   lang="${i%[_@]*}"
   mkdir -p /app/share/runtime/locale/"${lang}"/resource
-  mv /app/libreoffice/program/resource/"${i}" /app/share/runtime/locale/"${lang}"/resource
-  ln -s ../../../share/runtime/locale/"${lang}"/resource/"${i}" /app/libreoffice/program/resource
+  mv /app/librebureau/program/resource/"${i}" /app/share/runtime/locale/"${lang}"/resource
+  ln -s ../../../share/runtime/locale/"${lang}"/resource/"${i}" /app/librebureau/program/resource
 done
 
 # The .../share/registry/res/registry_*.xcd glob may match nothing (the
@@ -48,7 +48,7 @@ done
 # match at least .../share/registry/Langpack-en-US.xcd and
 # .../share/registry/res/fcfg_langpack-en-US.xcd, respectively):
 shopt -s nullglob
-for i in /app/libreoffice/share/registry/Langpack-*.xcd /app/libreoffice/share/registry/res/{fcfg_langpack,registry}_*.xcd
+for i in /app/librebureau/share/registry/Langpack-*.xcd /app/librebureau/share/registry/res/{fcfg_langpack,registry}_*.xcd
 do
   basename="$(basename "${i}" .xcd)"
   lang="${basename#Langpack-}"

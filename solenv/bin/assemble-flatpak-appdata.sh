@@ -20,35 +20,33 @@
 set -e
 
 ## $3.appdata.xml is manually derived from the various
-## inst/share/metainfo/libreoffice-*.appdata.xml (at least recent GNOME Software
+## inst/share/metainfo/librebureau-*.appdata.xml (at least recent GNOME Software
 ## doesn't show more than five screenshots anyway, so restrict to one each from
-## the five libreoffice-*.appdata.xml: Writer, Calc, Impress, Draw, Base):
+## the five librebureau-*.appdata.xml: Writer, Calc, Impress, Draw, Base):
 cat <<EOF >"${1?}${3?}".appdata.xml
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop">
  <id>${3?}</id>
  <metadata_license>CC0-1.0</metadata_license>
  <project_license>MPL-2.0</project_license>
- <name>LibreOffice</name>
- <summary>The LibreOffice productivity suite</summary>
+ <name>LibreBureau</name>
+ <summary>The LibreBureau productivity suite</summary>
  <description>
-  <p>LibreOffice is a powerful office suite.  Its clean interface and
+  <p>LibreBureau is a powerful office suite.  Its clean interface and
   feature-rich tools help you unleash your creativity and enhance your
-  productivity.  LibreOffice includes several applications that make it the most
+  productivity.  LibreBureau includes several applications that make it the most
   powerful Free and Open Source office suite on the market: Writer (word
   processing), Calc (spreadsheets), Impress (presentations), Draw (vector
   graphics and flowcharts), Base (databases), and Math (formula editing).</p>
-  <p>LibreOffice supports opening and saving into a wide variety of formats, so
+  <p>LibreBureau supports opening and saving into a wide variety of formats, so
   you can easily share documents with users of other popular office suites
   without worrying about compatibility.</p>
  </description>
  <launchable type="desktop-id">${3?}.desktop</launchable>
- <url type="homepage">http://www.libreoffice.org/discover/libreoffice/</url>
- <url type="bugtracker">https://bugs.documentfoundation.org/</url>
- <url type="donation">https://donate.libreoffice.org/</url>
+ <url type="homepage">https://github.com/Soccera1/LibreBureau</url>
+ <url type="bugtracker">https://github.com/Soccera1/LibreBureau/issues</url>
  <url type="faq">https://wiki.documentfoundation.org/Faq</url>
  <url type="help">http://www.libreoffice.org/get-help/documentation/</url>
- <url type="translate">https://wiki.documentfoundation.org/Translating_LibreOffice</url>
  <screenshots>
   <screenshot type="default">
    <image>https://hub.libreoffice.org/screenshots/writer-01.png</image>
@@ -75,8 +73,7 @@ cat <<EOF >"${1?}${3?}".appdata.xml
    <caption>Sample Math document</caption>
   </screenshot>
  </screenshots>
- <developer_name>The Document Foundation</developer_name>
- <update_contact>libreoffice_at_lists.freedesktop.org</update_contact>
+ <developer_name>LibreBureau contributors</developer_name>
  <kudos>
   <kudo>HiDpiIcon</kudo>
   <kudo>HighContrast</kudo>

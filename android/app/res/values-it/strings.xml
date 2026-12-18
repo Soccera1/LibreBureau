@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_settings">Impostazioni del Visualizzatore di LibreOffice</string>
+    <string name="app_name_settings">Impostazioni del Visualizzatore di LibreBureau</string>
     <string name="app_credits">https://it.libreoffice.org/</string>
     <string name="app_vendor">Versione fornita da $VENDOR.</string>
     <string name="readonly_file">Questo file è di sola lettura.</string>
     <string name="about_license">Mostra licenza</string>
-    <string name="app_name">Visualizzatore di LibreOffice</string>
-    <string name="app_description">Il Visualizzatore di LibreOffice è un\'app per visualizzare i documenti basata su LibreOffice.</string>
+    <string name="app_name">Visualizzatore di LibreBureau</string>
+    <string name="app_description">Il Visualizzatore di LibreBureau è un\'app per visualizzare i documenti basata su LibreBureau.</string>
     <string name="about_notice">Mostra avviso</string>
     <string name="new_textdocument">Nuovo documento di testo</string>
     <string name="new_presentation">Nuova presentazione</string>

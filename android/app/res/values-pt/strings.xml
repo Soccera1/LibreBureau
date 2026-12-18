@@ -2,7 +2,7 @@
 <resources>
     <string name="pdf_export_finished">Exportação PDF terminada</string>
     <string name="pref_developer_mode_summary">Ativa o modo de desenvolvedor para enviar comandos UNO na aplicação. Use por sua conta e risco.</string>
-    <string name="app_description">O visualizador LibreOffice é baseado no LibreOffice.</string>
+    <string name="app_description">O visualizador LibreBureau é baseado no LibreBureau.</string>
     <string name="calc_show">Mostrar</string>
     <string name="pref_developer_mode">Modo de desenvolvimento</string>
     <string name="action_pwd_dialog_cancel">Cancelar</string>
@@ -102,7 +102,7 @@
     <string name="title_browser">Todos os ficheiros</string>
     <string name="take_photo">Obter foto</string>
     <string name="unable_to_save">Não foi possível guardar o ficheiro</string>
-    <string name="app_name">Visualizador LibreOffice</string>
+    <string name="app_name">Visualizador LibreBureau</string>
     <string name="insert_table">Inserir tabela</string>
     <string name="action_add_slide">Adicionar diapositivo</string>
     <string name="action_cancel">Cancelar</string>

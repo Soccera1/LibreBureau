@@ -30,7 +30,7 @@ StartupNotify=true
 X-GIO-NoFuse=true
 Keywords=Data;SQL;
 InitialPreference=5
-StartupWMClass=libreoffice-base
+StartupWMClass=librebureau-base
 X-KDE-Protocols=file,http,webdav,webdavs
 
 Actions=NewDocument;

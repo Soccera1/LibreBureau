@@ -58,9 +58,9 @@
     <string name="action_back">Terug</string>
     <string name="tabhost_insert">Invoeg</string>
     <string name="alert_ok">OK</string>
-    <string name="app_name">LibreOffice Leser</string>
-    <string name="app_name_settings">LibreOffice Leser Instellings</string>
-    <string name="app_description">LibreOffice Viewer is \'n dokument-leser gebaseer op LibreOffice.</string>
+    <string name="app_name">LibreBureau Leser</string>
+    <string name="app_name_settings">LibreBureau Leser Instellings</string>
+    <string name="app_description">LibreBureau Viewer is \'n dokument-leser gebaseer op LibreBureau.</string>
     <string name="select_file_to_open">Kies lêer om oop te maak</string>
     <string name="pref_experimental_editing_summary">Skakel die eksperimentele wysigingsmodus aan. Gebruik op eie risiko.</string>
     <string name="pref_developer_mode">Ontwikkelaarmodus</string>

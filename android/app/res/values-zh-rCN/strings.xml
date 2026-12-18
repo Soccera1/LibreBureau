@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_settings">LibreOffice 查看器设置</string>
-    <string name="app_name">LibreOffice 查看器</string>
-    <string name="app_description">LibreOffice 查看器是一款基于 LibreOffice 的文档查看软件。</string>
+    <string name="app_name_settings">LibreBureau 查看器设置</string>
+    <string name="app_name">LibreBureau 查看器</string>
+    <string name="app_description">LibreBureau 查看器是一款基于 LibreBureau 的文档查看软件。</string>
     <string name="action_rename_worksheet">重命名工作表</string>
     <string name="select_file_to_open">选择要打开的文件</string>
     <string name="search_find_previous">查找上一个</string>

@@ -3,10 +3,10 @@
     <string name="calc_optimal_length_default_text">Introduza lonxitude extra en centésimas de milímetro</string>
     <string name="compress_photo_no_compress">Non comprimir</string>
     <string name="new_presentation">Nova presentación</string>
-    <string name="app_name">Visor do LibreOffice</string>
+    <string name="app_name">Visor do LibreBureau</string>
     <string name="calc_adjust_width">Axustar largura</string>
-    <string name="app_name_settings">Configuración do visor do LibreOffice</string>
-    <string name="app_description">O Visor do LibreOffice é un visor de documentos baseado no LibreOffice.</string>
+    <string name="app_name_settings">Configuración do visor do LibreBureau</string>
+    <string name="app_description">O Visor do LibreBureau é un visor de documentos baseado no LibreBureau.</string>
     <string name="app_credits">https://www.libreoffice.org</string>
     <string name="app_vendor">Esta versión foi fornecida por $VENDOR.</string>
     <string name="readonly_file">Este ficheiro só permite lectura.</string>

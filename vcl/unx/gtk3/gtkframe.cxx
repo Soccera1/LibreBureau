@@ -2004,14 +2004,14 @@ void GtkSalFrame::Show( bool bVisible, bool /*bNoActivate*/ )
          before gdk_wayland_window_set_application_id was available gtk
          under wayland lacked a way to change the app_id of a window, so
          brute force everything as a startcenter when initially shown to at
-         least get the default LibreOffice icon and not the broken app icon
+         least get the default LibreBureau icon and not the broken app icon
         */
         static bool bAppIdImmutable = DLSYM_GDK_IS_WAYLAND_DISPLAY(getGdkDisplay()) &&
                                       !dlsym(nullptr, "gdk_wayland_window_set_application_id");
         if (bAppIdImmutable)
         {
             OString sOrigName(g_get_prgname());
-            g_set_prgname("libreoffice-startcenter");
+            g_set_prgname("librebureau-startcenter");
             gtk_widget_set_visible(m_pWindow, true);
             g_set_prgname(sOrigName.getStr());
         }

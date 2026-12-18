@@ -3,9 +3,9 @@
     <string name="create_file">Δημιουργία νέου αρχείου</string>
     <string name="message_saving_failed">Αποτυχία αποθήκευσης του εγγράφου.</string>
     <string name="action_presentation">Προβολή παρουσίασης</string>
-    <string name="app_name">Προβολή LibreOffice</string>
-    <string name="app_name_settings">Ρυθμίσεις της προβολής του LibreOffice</string>
-    <string name="app_description">Η προβολή του LibreOffice είναι ένα πρόγραμμα προβολής εγγράφων που βασίζεται στο LibreOffice.</string>
+    <string name="app_name">Προβολή LibreBureau</string>
+    <string name="app_name_settings">Ρυθμίσεις της προβολής του LibreBureau</string>
+    <string name="app_description">Η προβολή του LibreBureau είναι ένα πρόγραμμα προβολής εγγράφων που βασίζεται στο LibreBureau.</string>
     <string name="select_file_to_open">Επιλέξτε αρχείο για άνοιγμα</string>
     <string name="pref_experimental_editing">Πειραματική λειτουργία</string>
     <string name="action_keyboard">Εμφάνιση πληκτρολογίου</string>

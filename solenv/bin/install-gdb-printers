@@ -11,7 +11,7 @@ GDBDIR="${SRCDIR}/solenv/gdb"
 INSTALLDIR="${TESTINSTALLDIR}"
 DYLIB=so
 if [ "$(uname)" = Darwin ]; then
-    INSTALLDIR=$INSTALLDIR/LibreOffice.app/Contents
+    INSTALLDIR=$INSTALLDIR/LibreBureau.app/Contents
     DYLIB=dylib
 fi
 

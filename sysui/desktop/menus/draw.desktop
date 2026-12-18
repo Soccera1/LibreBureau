@@ -30,7 +30,7 @@ StartupNotify=true
 X-GIO-NoFuse=true
 Keywords=Vector;Schema;Diagram;Layout;OpenDocument Graphics;Microsoft Publisher;Microsoft Visio;Corel Draw;cdr;odg;svg;pdf;vsd;
 InitialPreference=5
-StartupWMClass=libreoffice-draw
+StartupWMClass=librebureau-draw
 X-KDE-Protocols=file,http,webdav,webdavs
 
 Actions=NewDocument;

@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name_settings">Agordaro por LibreOffice-vidigilo</string>
-    <string name="app_name">LibreOffice-vidigilo</string>
+    <string name="app_name_settings">Agordaro por LibreBureau-vidigilo</string>
+    <string name="app_name">LibreBureau-vidigilo</string>
     <string name="app_version">Versio: %1$s&lt;br&gt;Build ID: &lt;a href=https://hub.libreoffice.org/git-core/%2$s&gt;%2$s&lt;/a&gt;</string>
-    <string name="app_description">LibreOffice-Vidigilo estas dokument-vidigilo bazita sur LibreOffice.</string>
+    <string name="app_description">LibreBureau-Vidigilo estas dokument-vidigilo bazita sur LibreBureau.</string>
     <string name="app_credits">https://www.libreoffice.org</string>
     <string name="app_vendor">Ĉi tiun eldonon liveris $VENDOR.</string>
     <string name="readonly_file">Ĉi tiu dosiero estas nurlega.</string>

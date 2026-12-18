@@ -7,12 +7,12 @@
 # file, You can obtain one at http://mozilla.org/MPL/2.0/.
 #
 
-PRODUCTLIST := libreoffice libreofficedev
+PRODUCTLIST := librebureau librebureaudev
 PKGVERSION := $(LIBO_VERSION_MAJOR).$(LIBO_VERSION_MINOR).$(LIBO_VERSION_MICRO)
 PKGVERSIONSHORT := $(LIBO_VERSION_MAJOR).$(LIBO_VERSION_MINOR)
-PRODUCTNAME.libreoffice := LibreOffice
-PRODUCTNAME.libreofficedev := LibreOfficeDev
-UNIXFILENAME.libreoffice := libreoffice$(PKGVERSIONSHORT)
-UNIXFILENAME.libreofficedev := libreofficedev$(PKGVERSIONSHORT)
+PRODUCTNAME.librebureau := LibreBureau
+PRODUCTNAME.librebureaudev := LibreBureauDev
+UNIXFILENAME.librebureau := librebureau$(PKGVERSIONSHORT)
+UNIXFILENAME.librebureaudev := librebureaudev$(PKGVERSIONSHORT)
 
 # vim: set noet sw=4 ts=4:

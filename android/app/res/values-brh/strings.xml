@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_version">ورژن: %1$s&lt;br&gt;Build ID: &lt;a href=https://hub.libreoffice.org/git-core/%2$s&gt;%2$s&lt;/a&gt;</string>
-    <string name="app_description">LibreOffice Viewer اسے LibreOffice نا زی اے جوڑ بروکو ڈاکومینٹ اروک اسے.</string>
+    <string name="app_description">LibreBureau Viewer اسے LibreBureau نا زی اے جوڑ بروکو ڈاکومینٹ اروک اسے.</string>
     <string name="app_vendor">دا رلیز $VENDOR نا پارہ غان اتنگانے.</string>
     <string name="readonly_file">دا فائل صرف خواننگ اکے.</string>
     <string name="about_license">لائسنس ہربو</string>

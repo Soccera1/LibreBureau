@@ -41,7 +41,7 @@ def create_creator_json():
         "name": lo_name,
         "name_base": lo_name,
         "comments": "Testing a libo installer",
-        "installdir": "LibreOffice Test",
+        "installdir": "LibreBureau Test",
         "startmenu_shortcut": "program/soffice.exe",
         "desktop_shortcut": "program/soffice.exe",
         "addremove_icon": uninstaller_icon,
@@ -55,16 +55,16 @@ def create_creator_json():
         },
         "parts": [
             {
-                "id": "libreoffice",
-                "title": "The LibreOffice Suite",
-                "description": "This is a test for the LibreOffice installer",
+                "id": "librebureau",
+                "title": "The LibreBureau Suite",
+                "description": "This is a test for the LibreBureau installer",
                 "absent": "disallow",
                 "staged_dir": "main"
             },
             {
-                "id": "libreofficefonts",
-                "title": "The LibreOffice Fonts ",
-                "description": "This is a test for the LibreOffice Fonts",
+                "id": "librebureaufonts",
+                "title": "The LibreBureau Fonts ",
+                "description": "This is a test for the LibreBureau Fonts",
                 "absent": "allow",
                 "staged_dir": "libo-fonts"
             }

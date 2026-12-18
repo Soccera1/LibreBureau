@@ -160,14 +160,14 @@ def bootstrap(soffice=None, delays=(1, 3, 5, 7), report=lambda *args: None):
             if "UNO_PATH" in os.environ:
                 sOffice = os.path.join(os.environ["UNO_PATH"], sOffice)
             elif platform == "darwin":  # any other un-hardcoded suggestion?
-                sOffice = "/Applications/LibreOffice.App/Contents/MacOS/soffice"
+                sOffice = "/Applications/LibreBureau.app/Contents/MacOS/soffice"
 
         # Intercept and correct the path for LODE macOS build environments
         if platform == "darwin":
             if "instdir/program/soffice" in sOffice and not os.path.exists(sOffice):
                 sOffice = sOffice.replace(
                     "instdir/program/soffice",
-                    "instdir/LibreOfficeDev.app/Contents/MacOS/soffice"
+                    "instdir/LibreBureauDev.app/Contents/MacOS/soffice"
                 )
 
         if platform.startswith("win"):

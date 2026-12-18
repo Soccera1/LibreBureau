@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Visualitzador del LibreOffice</string>
+    <string name="app_name">Visualitzador del LibreBureau</string>
     <string name="app_credits">https://ca.libreoffice.org</string>
     <string name="action_keyboard">Mostra el teclat</string>
     <string name="action_save">Desa</string>
@@ -18,8 +18,8 @@
     <string name="part">Part</string>
     <string name="automatic">Automàtic</string>
     <string name="font_color">Color de la lletra</string>
-    <string name="app_name_settings">Paràmetres del visualitzador del LibreOffice</string>
-    <string name="app_description">Aquesta aplicació és un visualitzador de documents basat en el LibreOffice.</string>
+    <string name="app_name_settings">Paràmetres del visualitzador del LibreBureau</string>
+    <string name="app_description">Aquesta aplicació és un visualitzador de documents basat en el LibreBureau.</string>
     <string name="readonly_file">Aquest fitxer és només de lectura.</string>
     <string name="about_license">Mostra la llicència</string>
     <string name="new_textdocument">Document de text nou</string>

@@ -30,9 +30,9 @@ emscripten_install_files := \
 .PHONY: $(call gb_CustomTarget_get_target,instsetoo_native/emscripten-install)
 $(call gb_CustomTarget_get_target,instsetoo_native/emscripten-install): \
     | $(call gb_Postprocess_get_target,AllModulesButInstsetNative)
-	mkdir -p $(WORKDIR)/installation/LibreOffice/emscripten
+	mkdir -p $(WORKDIR)/installation/LibreBureau/emscripten
 	for i in $(emscripten_install_files); do \
-        cp $(INSTDIR)/program/$$i $(WORKDIR)/installation/LibreOffice/emscripten/ || exit 1; \
+        cp $(INSTDIR)/program/$$i $(WORKDIR)/installation/LibreBureau/emscripten/ || exit 1; \
     done
 
 # vim: set noet sw=4 ts=4:

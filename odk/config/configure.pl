@@ -649,8 +649,8 @@ sub searchprog
 
 sub searchMacOffice
 {
-    if (-d "/Applications/LibreOffice.app" ) {
-        return "/Applications/LibreOffice.app"
+    if (-d "/Applications/LibreBureau.app" ) {
+        return "/Applications/LibreBureau.app"
     }
     if (-d "/Applications/OpenOffice.org.app" ) {
         return "/Applications/OpenOffice.org.app"
@@ -670,9 +670,9 @@ sub searchMacOffice
 
 sub searchoffice
 {
-    my $offset = rindex($main::sdkpath, "/libreoffice");
+    my $offset = rindex($main::sdkpath, "/librebureau");
     my $tmpOffice = substr($main::sdkpath, 0, $offset);
-    my $officepath = "$tmpOffice/libreoffice";
+    my $officepath = "$tmpOffice/librebureau";
 
 #   if ( $main::OO_MINORVERSION > 0) {
 #       $officepath = "$officepath$main::OO_MINORVERSION";

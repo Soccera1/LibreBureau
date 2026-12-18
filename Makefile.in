@@ -73,7 +73,7 @@ check-if-root:
 	@if test ! `uname` = 'Haiku' -a `id -u` = 0 && test -z $$container; then \
 		if test ! -x "$$(command -v systemd-detect-virt)" || ! systemd-detect-virt -c -q; then \
 			echo; \
-			echo 'Building LibreOffice as root is a very bad idea, use a regular user.'; \
+			echo 'Building LibreBureau as root is a very bad idea, use a regular user.'; \
 			echo; \
 			exit 1; \
 		fi \
@@ -512,7 +512,7 @@ create-mar:
 	rm -fr $(WORKDIR)/installation/temp/
 	mkdir -p $(WORKDIR)/installation/temp/
 	mkdir -p $(WORKDIR)/installation/mar/
-	tar -xzf $(WORKDIR)/installation/LibreOfficeDev/archive/install/en-US/LibreOffice* -C $(WORKDIR)/installation/temp/
+	tar -xzf $(WORKDIR)/installation/LibreBureauDev/archive/install/en-US/LibreBureau* -C $(WORKDIR)/installation/temp/
 	$(SRCDIR)/bin/update/make_full_update.sh $(WORKDIR)/installation/mar/test.mar $(WORKDIR)/installation/temp/*/
 
 upload-symbols:

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Leitor de LibreOffice</string>
-    <string name="app_name_settings">Configuração do leitor de LibreOffice</string>
-    <string name="app_description">Esta aplicação é um leitor de documentos baseado no LibreOffice.</string>
+    <string name="app_name">Leitor de LibreBureau</string>
+    <string name="app_name_settings">Configuração do leitor de LibreBureau</string>
+    <string name="app_description">Esta aplicação é um leitor de documentos baseado no LibreBureau.</string>
     <string name="app_credits">https://pt-br.libreoffice.org</string>
     <string name="app_vendor">Esta versão foi fornecida por $VENDOR.</string>
     <string name="readonly_file">Este arquivo é somente leitura.</string>

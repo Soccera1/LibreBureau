@@ -27,7 +27,7 @@
 
 int main(int argc, char** argv)
 {
-    QApplication::setOrganizationName("LibreOffice");
+    QApplication::setOrganizationName("LibreBureau");
     QApplication::setOrganizationDomain("libreoffice.org");
     QApplication::setApplicationName(QStringLiteral("lo_kde5filepicker"));
     QApplication::setQuitOnLastWindowClosed(false);

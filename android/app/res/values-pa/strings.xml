@@ -2,7 +2,7 @@
 <resources>
     <string name="action_save_as">…ਵਜੋਂ ਸੰਭਾਲੋ</string>
     <string name="compress_photo_medium_size">ਮੱਧਮ ਆਕਾਰ</string>
-    <string name="app_description">LibreOffice ਦਰਸ਼ਕ LibreOffice ਉੱਤੇ ਅਧਾਰਿਤ ਦਸਤਾਵੇਜ਼ ਦਰਸ਼ਕ ਹੈ।</string>
+    <string name="app_description">LibreBureau ਦਰਸ਼ਕ LibreBureau ਉੱਤੇ ਅਧਾਰਿਤ ਦਸਤਾਵੇਜ਼ ਦਰਸ਼ਕ ਹੈ।</string>
     <string name="app_credits">https://www.libreoffice.org</string>
     <string name="app_vendor">ਇਹ ਰੀਲਿਜ਼ $VENDOR ਵਲੋਂ ਤਿਆਰ ਕੀਤਾ ਗਿਆ ਸੀ।</string>
     <string name="readonly_file">ਇਹ ਫਾਈਲ ਸਿਰਫ਼ ਪੜ੍ਹਨ ਲਈ ਹੈ।</string>
@@ -83,8 +83,8 @@
     <string name="highlight_color">ਉਭਾਰਨ ਲਈ ਰੰਗ</string>
     <string name="font_color">ਫ਼ੋਂਟ ਦਾ ਰੰਗ</string>
     <string name="automatic">ਆਪਣੇ-ਆਪ</string>
-    <string name="app_name">LibreOffice ਦਰਸ਼ਕ</string>
-    <string name="app_name_settings">LibreOffice ਦਰਸ਼ਕ ਸੈਟਿੰਗਾਂ</string>
+    <string name="app_name">LibreBureau ਦਰਸ਼ਕ</string>
+    <string name="app_name_settings">LibreBureau ਦਰਸ਼ਕ ਸੈਟਿੰਗਾਂ</string>
     <string name="app_version">ਵਰਜ਼ਨ: %1$s&lt;br&gt;ਬਿਲਡ ID: &lt;a href=https://hub.libreoffice.org/git-core/%2$s&gt;%2$s&lt;/a&gt;</string>
     <string name="search_find_next">ਅੱਗੇ ਲੱਭੋ</string>
     <string name="pref_experimental_editing_summary">ਤਜਰਬੇ ਅਧੀਨ ਸੋਧ ਢੰਗ ਨੂੰ ਸਮਰੱਥ ਕਰੋ। ਇਸ ਨੂੰ ਆਪਣੀ ਜੁੰਮੇਵਾਰੀ ਉੱਤੇ ਵਰਤੋਂ।</string>

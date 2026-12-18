@@ -88,7 +88,7 @@ void request(
         proxy.get(), method,
         g_variant_new(
             "(asss@a{sv})", builder.get(), iactUtf8.getStr(),
-            "libreoffice-startcenter.desktop", pk_make_platform_data()),
+            "librebureau-startcenter.desktop", pk_make_platform_data()),
         G_DBUS_CALL_FLAGS_NONE, -1, nullptr, &error.getRef()), GVariantDeleter());
 }
 

@@ -45,7 +45,7 @@ OUString IconHelper::GetAppIconName(sal_uInt16 nIcon)
         return u"org.libreoffice.LibreOffice."_ustr + sAppName;
     }
 
-    return u"libreoffice-"_ustr + sAppName;
+    return u"librebureau-"_ustr + sAppName;
 }
 
 OUString IconHelper::GetInternalAppIconName(sal_uInt16 nIcon)

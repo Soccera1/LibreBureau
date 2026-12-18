@@ -1,21 +1,62 @@
-# LibreOffice
-[![Coverity Scan Build Status](https://scan.coverity.com/projects/211/badge.svg)](https://scan.coverity.com/projects/211) [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/307/badge)](https://www.bestpractices.dev/projects/307) [![Translation status](https://weblate.documentfoundation.org/widgets/libo_ui-master/-/svg-badge.svg)](https://weblate.documentfoundation.org/engage/libo_ui-master/?utm_source=widget)
+# LibreBureau
 
-<img align="right" width="150" src="https://opensource.org/wp-content/uploads/2009/06/OSIApproved.svg">
+LibreBureau is an independent fork of [LibreOffice](https://www.libreoffice.org/).
+It includes Writer, Calc, Impress, Draw, Base and Math.
 
-LibreOffice is an integrated office suite based on copyleft licenses
-and compatible with most document formats and standards. Libreoffice
-is backed by The Document Foundation, which represents a large
-independent community of enterprises, developers and other volunteers
-moved by the common goal of bringing to the market the best software
-for personal productivity. LibreOffice is open source, and free to
-download, use and distribute.
+## Why we forked
 
-A quick overview of the LibreOffice code structure.
+On 14 December 2026, The Document Foundation’s board
+[voted 5–2 to approve revised statutes](https://community.documentfoundation.org/t/decision-statute-change-2026/13995).
+We share the dissenting directors’ concern about replacing *freie Nutzung*
+(free use) with *kostenfreie Nutzung* (use at no cost). Price alone says
+nothing about what users are free to do with the software.
+
+If price alone defined freedom, the free web editions of
+[Microsoft Office](https://www.microsoft.com/en-us/microsoft-365/free-office-online-for-the-web)
+and [Google Docs, Sheets and Slides](https://workspace.google.com/intl/en_us/resources/what-is-workspace/)
+would already qualify. That’s the problem with confusing freeware with
+free software. You pay nothing to get started, but neither vendor gives
+you the freedom to study the full source code, modify it and distribute
+your own version. We consider both suites cancers on the software
+industry because they make dependence on a single vendor feel like freedom.
+
+The board’s decision seems to embrace that same definition of “free”.
+We believe this directly contradicts
+[LibreOffice’s founding purpose](https://blog.documentfoundation.org/blog/2025/09/28/libreoffice-turns-15/),
+which put users’ freedom to modify the software and the community’s
+independence from corporate control at the heart of the project.
+
+We’re extremely concerned about the future of LibreOffice as a project.
+Earlier in 2026, The Document Foundation removed Collabora employees
+from its membership. [Collabora objected and moved code review for its branches to its own server](https://forum.collaboraonline.com/t/tdf-ejects-its-core-developers/4552).
+[The foundation said](https://blog.documentfoundation.org/blog/2026/04/01/comment-about-collabora-blog-post/)
+its bylaws required the removals because of a legal dispute. It also said
+those developers remained welcome to contribute and that the licence
+allowed Collabora to develop its own product.
+
+### My personal conspiracy theory
+
+I have no evidence that the board plans to change LibreOffice’s licence
+or that it acted out of spite. The December vote concerned the foundation’s
+statutes and left [LibreOffice’s licence](https://www.libreoffice.org/licenses/) unchanged.
+
+Still, given that dispute, I wonder whether the board wants to make it
+harder for Collabora Office to keep taking changes from LibreOffice into
+its own fork, perhaps even out of spite. My suspicion is that future code
+could end up under source-available terms. We might still be able to read
+it while losing the freedom to incorporate it into other office suites.
+That would affect every fork, including LibreBureau.
+
+### Our commitment
+
+We started LibreBureau to keep those freedoms central to the project.
+You can run the suite for any purpose, study and change its source code,
+and share both original and modified copies. See [COPYING](COPYING) for
+the license terms.
 
 ## Overview
 
-You can develop for LibreOffice in one of two ways, one
+You can develop for LibreBureau in one of two ways, one
 recommended and one much less so. First the somewhat less recommended
 way: it is possible to use the SDK to develop an extension,
 for which you can read the [API docs](https://api.libreoffice.org/)
@@ -23,13 +64,13 @@ and [Developers Guide](https://wiki.documentfoundation.org/Documentation/DevGuid
 This re-uses the (extremely generic) UNO APIs that are also used by
 macro scripting in StarBasic.
 
-The best way to add a generally useful feature to LibreOffice
+The best way to add a generally useful feature to LibreBureau
 is to work on the code base however. Overall this way makes it easier
 to compile and build your code, it avoids any arbitrary limitations of
 our scripting APIs, and in general is far more simple and intuitive -
 if you are a reasonably able C++ programmer.
 
-## AI policy
+## Upstream AI policy
 
 [AI policy in TDF wiki](https://wiki.documentfoundation.org/Development/AI_policy).
 
@@ -39,7 +80,7 @@ The C++ baseline is C++23. The available features are constrained by
 the minimum compiler versions.
 
 These are the current minimum operating system and compiler versions to
-run and compile LibreOffice, also used by the TDF builds:
+run and compile LibreBureau:
 
 * Windows:
     * Runtime: Windows 10
@@ -60,7 +101,7 @@ run and compile LibreOffice, also used by the TDF builds:
     * Build: Qt 5.15 with Qt supported Emscripten 1.39.8
     * See [README.wasm](static/README.wasm.md)
 
-Java is required for building many parts of LibreOffice. In TDF Wiki article
+Java is required for building many parts of LibreBureau. In TDF Wiki article
 [Development/Java](https://wiki.documentfoundation.org/Development/Java), the
 exact modules that depend on Java are listed.
 
@@ -136,13 +177,11 @@ benefit of external users of this API.
 `loplugin:includeform (compilerplugins/clang/includeform.cxx)` enforces these rules.
 
 
-## Finding Out More
+## Contributing to LibreBureau
 
-Beyond this, you can read the `README.md` files, send us patches, ask
-on the mailing list libreoffice@lists.freedesktop.org (no subscription
-required) or poke people on IRC `#libreoffice-dev` on irc.libera.chat -
-we're a friendly and generally helpful mob. We know the code can be
-hard to get into at first, and so there are no silly questions.
+Read the `README.md` in the module you want to change. Use the
+[LibreBureau repository](https://github.com/Soccera1/LibreBureau) to report
+issues or submit patches for this fork.
 
 ## SAST Tools
 

@@ -100,9 +100,9 @@
     <string name="font_color">Pismowa barba</string>
     <string name="action_rename_slide">Foliju přemjenować</string>
     <string name="automatic">Awtomatiski</string>
-    <string name="app_name">LibreOffice Viewer</string>
-    <string name="app_name_settings">Nastajenja LibreOffice Viewer</string>
-    <string name="app_description">LibreOffice Viewer je dokumentowy wobhladowak, kotryž na LibreOffice bazuje.</string>
+    <string name="app_name">LibreBureau Viewer</string>
+    <string name="app_name_settings">Nastajenja LibreBureau Viewer</string>
+    <string name="app_description">LibreBureau Viewer je dokumentowy wobhladowak, kotryž na LibreBureau bazuje.</string>
     <string name="about_license">Licencu pokazać</string>
     <string name="about_privacy_policy">Prawidła priwatnosće</string>
     <string name="search_find_previous">Předchadny pytać</string>

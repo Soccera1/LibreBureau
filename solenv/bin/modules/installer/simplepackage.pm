@@ -411,7 +411,7 @@ sub create_package
                 push( @installer::globals::logfileinfo, $infoline);
             }
         }
-        elsif ($volume_name_classic_app eq 'LibreOffice' || $volume_name_classic_app eq 'LibreOfficeDev')
+        elsif ($volume_name_classic_app eq 'LibreBureau' || $volume_name_classic_app eq 'LibreBureauDev')
         {
             my $subdir = "$tempdir/$packagename/$volume_name_classic_app.app/Contents/Resources";
             if ( ! -d $subdir ) { installer::systemactions::create_directory($subdir); }
@@ -437,7 +437,7 @@ sub create_package
                 }
             }
         }
-        elsif ($volume_name_classic_app eq 'LibreOffice SDK' || $volume_name_classic_app eq 'LibreOfficeDev SDK')
+        elsif ($volume_name_classic_app eq 'LibreBureau SDK' || $volume_name_classic_app eq 'LibreBureauDev SDK')
         {
             if ( $ENV{'MACOSX_CODESIGNING_IDENTITY'} )
             {

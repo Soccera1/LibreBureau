@@ -28,8 +28,8 @@ eval 'exec perl -wS $0 ${1+"$@"}'
 $destdir = pop @ARGV;
 mkdir $destdir,0777;
 
-$productname = "LibreOffice";
-$productfilename = "libreoffice";
+$productname = "LibreBureau";
+$productfilename = "librebureau";
 $urls = 0;
 $prefix = "";
 $iconprefix = "";

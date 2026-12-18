@@ -1,9 +1,9 @@
-.TH libreoffice "1" "2010-12-18" "LibreOffice" "User Commands"
+.TH librebureau "1" "2010-12-18" "LibreBureau" "User Commands"
 .SH Name
-libreoffice \- LibreOffice office suite
+librebureau \- LibreBureau office suite
 
 .SH SYNOPSIS
-.B libreoffice
+.B librebureau
 [\fB\-\-accept\=\fIaccept\-string\fR] [\fB\-\-base\fR] [\fB\-\-calc\fR]
 [\fB\-\-cat\fR \fIfile\fR]
 [\fB\-\-convert\-to\fR output_file_extension[:output_filter_name] [\-\-outdir output_dir] \fIfile\fR]...
@@ -37,10 +37,10 @@ libreoffice \- LibreOffice office suite
 .br
 
 .SH DESCRIPTION
-LibreOffice (LO for short) is a multi-platform office productivity suite.
+LibreBureau is a multi-platform office productivity suite.
 It was derived from OpenOffice.org 3.3 Beta on September 28, 2010.
 
-\fBlibreoffice\fR is a shell script that sets up the environment and
+\fBlibrebureau\fR is a shell script that sets up the environment and
 passes the command line arguments to the \fBsoffice.bin\fR binary.
 
 Alternatively, the following helper scripts start the respective module:
@@ -111,7 +111,7 @@ It implies \-\-invisible and strictly ignores any GUI environment.
 
 .TP
 \fB\-\-help\fR|\fB\-h\fR|\fB\-?\fR
-Lists LibreOffice command line parameters.
+Lists LibreBureau command line parameters.
 
 .TP
 \fB\-\-impress\fR
@@ -122,7 +122,7 @@ Starts with a new Impress document.
 Starts in invisible mode.
 
 Neither the start\-up logo nor the initial program window will be visible.
-LO can be controlled and documents and dialogs can be opened via the API.
+LibreBureau can be controlled and documents and dialogs can be opened via the API.
 
 When started with this parameter, it can only be quit using the taskmanager (Windows)
 or the kill command (UNIX based systems).
@@ -148,8 +148,8 @@ Creates the a new document from the given templates.
 
 .TP
 \fB\-\-nodefault\fR
-Starts LO without creating a new document.
-The next time you start LO, the welcome screen is shown.
+Starts LibreBureau without creating a new document.
+The next time you start LibreBureau, the welcome screen is shown.
 
 It's used together with \fB\-\-nologo\fR by quick starters. Note that \fB\-\-quickstart\fR
 has no longer been supported since OpenOffice.org 2.0.0.
@@ -164,9 +164,9 @@ Disables the splash screen at program start.
 
 .TP
 \fB\-\-norestore\fR
-Disables restart and file recovery after a system crash. It is possible that LO
+Disables restart and file recovery after a system crash. It is possible that LibreBureau
 will try to restore a file it keeps crashing on, if that happens \fB\-\-norestore\fR
-is the only way to start LO.
+is the only way to start LibreBureau.
 
 .TP
 \fB\-\-nosplash\fR
@@ -211,7 +211,7 @@ If a file name contains spaces, then it must be enclosed in quotation marks.
 
 .TP
 \fB\-\-quickstart \fB\-\-quickstart=no
-Starts LO with its quick starter.
+Starts LibreBureau with its quick starter.
 \fB\-\-quickstart disable the quick starter.
 
 Does not work with \-\-invisible or \-\-headless.
@@ -234,7 +234,7 @@ Use \fB\-\-unaccept\fR=\fIall\fR to close all open acceptors.
 
 .TP
 \fB\-\-terminate_after_init\fR
-Starts LO and terminates after it registers some UNO services.
+Starts LibreBureau and terminates after it registers some UNO services.
 Doesn't show the splash during startup.
 
 .TP
@@ -250,10 +250,10 @@ Starts with a new HTML document.
 Starts with a new Writer document.
 
 .SH TROUBLESHOOTING PROBLEMS
-See \fBhttp://wiki.documentfoundation.org/BugReport\fR for more details on how to report
-bugs in LibreOffice.
+See \fBhttps://github.com/Soccera1/LibreBureau/issues\fR for more details on how to report
+bugs in LibreBureau.
 .SH SEE ALSO
-.BR http://www.documentfoundation.org/
+.BR https://github.com/Soccera1/LibreBureau
 
 .SH AUTHOR
 This manual page was created by Rene Engelhard <rene@debian.org> for

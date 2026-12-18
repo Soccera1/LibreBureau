@@ -8,13 +8,13 @@ Globals
             UREPACKAGEVERSION @LIBO_VERSION_MAJOR@.@LIBO_VERSION_MINOR@.@LIBO_VERSION_MICRO@.@LIBO_VERSION_PATCH@@LIBO_VERSION_SUFFIX@
             URELAYERVERSION 1
             REFERENCEOOOMAJORMINOR 4.1
-            WINDOWSBASISROOTNAME LibreOffice
-            UNIXBASISROOTNAME libreoffice@LIBO_VERSION_MAJOR@.@LIBO_VERSION_MINOR@
+            WINDOWSBASISROOTNAME LibreBureau
+            UNIXBASISROOTNAME librebureau@LIBO_VERSION_MAJOR@.@LIBO_VERSION_MINOR@
             HIDELICENSEDIALOG 1
             PACKAGEPREFIX
             BASISPACKAGEPREFIX libobasis
-            UREPACKAGEPREFIX libreoffice
-            SOLSUREPACKAGEPREFIX libreoffice
+            UREPACKAGEPREFIX librebureau
+            SOLSUREPACKAGEPREFIX librebureau
             PROGRESSBARCOLOR 0,0,0
             PROGRESSFRAMECOLOR 102,102,102
             PROGRESSPOSITION 30,145
@@ -37,7 +37,7 @@ Globals
     }
 }
 
-LibreOffice
+LibreBureau
 {
     Settings
     {
@@ -66,24 +66,24 @@ LibreOffice
         active          1
         compression     5
         script          setup_osl
-        downloadname    LibreOffice_{productversion}_{os}_install_{languages}
-        langpackdownloadname    LibreOffice_{productversion}_languagepack_{os}_install_{languages}
-        helppackdownloadname    LibreOffice_{productversion}_helppack_{os}_install_{languages}
+        downloadname    LibreBureau_{productversion}_{os}_install_{languages}
+        langpackdownloadname    LibreBureau_{productversion}_languagepack_{os}_install_{languages}
+        helppackdownloadname    LibreBureau_{productversion}_helppack_{os}_install_{languages}
         include         {installscriptdir},{customtargetpath}/readlicense_oo/readme,{customtargetpath}/sysui/{pkgtype},{customtargetpath}/setup_native,{filelistpath}/PackageSet,{filelistpath}/GeneratedPackage,{filelistpath}/Package,{filelistpath}/ExtensionPackage,{filelistpath}/CustomTarget/helpcontent2/help3xsl/filelists,{extensionsdir},{licensepath},{packinfopath}
     }
 }
 
-LibreOfficeDev
+LibreBureauDev
 {
     Settings
     {
         variables
         {
-            PRODUCTNAME LibreOfficeDev
+            PRODUCTNAME LibreBureauDev
             PRODUCTVERSION @LIBO_VERSION_MAJOR@.@LIBO_VERSION_MINOR@
             PRODUCTEXTENSION .@LIBO_VERSION_MICRO@.@LIBO_VERSION_PATCH@@LIBO_VERSION_SUFFIX@
-            WINDOWSBASISROOTNAME LibreOfficeDev @LIBO_VERSION_MAJOR@
-            UNIXBASISROOTNAME libreofficedev@LIBO_VERSION_MAJOR@.@LIBO_VERSION_MINOR@
+            WINDOWSBASISROOTNAME LibreBureauDev @LIBO_VERSION_MAJOR@
+            UNIXBASISROOTNAME librebureaudev@LIBO_VERSION_MAJOR@.@LIBO_VERSION_MINOR@
             POSTVERSIONEXTENSION
             BUNDLEIDENTIFIER @MACOSX_BUNDLE_IDENTIFIER@
             BRANDPACKAGEVERSION @LIBO_VERSION_MAJOR@.@LIBO_VERSION_MINOR@
@@ -91,8 +91,8 @@ LibreOfficeDev
             BASEPRODUCTVERSION @LIBO_VERSION_MAJOR@.@LIBO_VERSION_MINOR@
             DEVELOPMENTPRODUCT 1
             BASISPACKAGEPREFIX lodevbasis
-            UREPACKAGEPREFIX libreofficedev
-            SOLSUREPACKAGEPREFIX libreofficedev
+            UREPACKAGEPREFIX librebureaudev
+            SOLSUREPACKAGEPREFIX librebureaudev
             REGISTRYLAYERNAME LayerDev
             UPDATEURL https://update.libreoffice.org/check.php
             ADD_INCLUDE_FILES cli_ure/version/version.txt,unoil/climaker/version.txt
@@ -111,21 +111,21 @@ LibreOfficeDev
         active          1
         compression     5
         script          setup_osl
-        downloadname    LibreOfficeDev_{productversion}_{os}_install_{languages}
-        langpackdownloadname    LibreOfficeDev_{productversion}_languagepack_{os}_install_{languages}
-        helppackdownloadname    LibreOfficeDev_{productversion}_helppack_{os}_install_{languages}
+        downloadname    LibreBureauDev_{productversion}_{os}_install_{languages}
+        langpackdownloadname    LibreBureauDev_{productversion}_languagepack_{os}_install_{languages}
+        helppackdownloadname    LibreBureauDev_{productversion}_helppack_{os}_install_{languages}
         include         {installscriptdir},{customtargetpath}/readlicense_oo/readme,{customtargetpath}/sysui/{pkgtype},{customtargetpath}/setup_native,{filelistpath}/PackageSet,{filelistpath}/GeneratedPackage,{filelistpath}/Package,{filelistpath}/ExtensionPackage,{filelistpath}/CustomTarget/helpcontent2/help3xsl/filelists,{extensionsdir},{licensepath},{packinfopath}
     }
 }
 
-LibreOffice_SDK
+LibreBureau_SDK
 {
     Settings
     {
-        downloadname LibreOffice-SDK_{packageversion}_{os}_install_{languages}
+        downloadname LibreBureau-SDK_{packageversion}_{os}_install_{languages}
         variables
         {
-            PRODUCTNAME LibreOffice
+            PRODUCTNAME LibreBureau
             PRODUCTVERSION @LIBO_VERSION_MAJOR@.@LIBO_VERSION_MINOR@
             PRODUCTEXTENSION .@LIBO_VERSION_MICRO@.@LIBO_VERSION_PATCH@@LIBO_VERSION_SUFFIX@
             POSTVERSIONEXTENSION SDK
@@ -135,7 +135,7 @@ LibreOffice_SDK
             PACKAGEREVISION {buildid}
             PACK_INSTALLED 1
             DMG_VOLUMEEXTENSION SDK
-            DATABASENAME libreoffice40sdk
+            DATABASENAME librebureau40sdk
             NO_README_IN_ROOTDIR 1
             LICENSENAME @LICENSE@
             IGNOREDIRECTORYLAYER 1
@@ -152,31 +152,31 @@ LibreOffice_SDK
     }
 }
 
-LibreOfficeDev_SDK
+LibreBureauDev_SDK
 {
     Settings
     {
-        downloadname LibreOfficeDev-SDK_{packageversion}_{os}_install_{languages}
+        downloadname LibreBureauDev-SDK_{packageversion}_{os}_install_{languages}
         variables
         {
-            PRODUCTNAME LibreOfficeDev
+            PRODUCTNAME LibreBureauDev
             PRODUCTVERSION @LIBO_VERSION_MAJOR@.@LIBO_VERSION_MINOR@
             PRODUCTEXTENSION .@LIBO_VERSION_MICRO@.@LIBO_VERSION_PATCH@@LIBO_VERSION_SUFFIX@
-            WINDOWSBASISROOTNAME LibreOfficeDev @LIBO_VERSION_MAJOR@
-            UNIXBASISROOTNAME libreofficedev@LIBO_VERSION_MAJOR@.@LIBO_VERSION_MINOR@
+            WINDOWSBASISROOTNAME LibreBureauDev @LIBO_VERSION_MAJOR@
+            UNIXBASISROOTNAME librebureaudev@LIBO_VERSION_MAJOR@.@LIBO_VERSION_MINOR@
             POSTVERSIONEXTENSION SDK
             BUNDLEIDENTIFIER @MACOSX_BUNDLE_IDENTIFIER@.SDK
             BRANDPACKAGEVERSION @LIBO_VERSION_MAJOR@.@LIBO_VERSION_MINOR@
             PACKAGEVERSION @LIBO_VERSION_MAJOR@.@LIBO_VERSION_MINOR@.@LIBO_VERSION_MICRO@.@LIBO_VERSION_PATCH@@LIBO_VERSION_SUFFIX@
             PACKAGEREVISION {buildid}
             BASISPACKAGEPREFIX lodevbasis
-            UREPACKAGEPREFIX libreofficedev
-            SOLSUREPACKAGEPREFIX libreofficedev
+            UREPACKAGEPREFIX librebureaudev
+            SOLSUREPACKAGEPREFIX librebureaudev
             REGISTRYLAYERNAME LayerDev
             DEVELOPMENTPRODUCT 1
             PACK_INSTALLED 1
             DMG_VOLUMEEXTENSION SDK
-            DATABASENAME libreoffice40devsdk
+            DATABASENAME librebureau40devsdk
             NO_README_IN_ROOTDIR 1
             LICENSENAME @LICENSE@
             IGNOREDIRECTORYLAYER 1
